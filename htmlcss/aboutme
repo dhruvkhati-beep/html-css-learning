@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IDK ki feture kya hone wala hai</title>
+    <style>
+        * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+        body{
+         background-color: rgb(165, 228, 251);
+         color: rgb(253, 254, 254);
+        }
+        header{
+            background-color: rgb(128, 216, 248);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        header p{
+            margin-top: 10px;
+            font-size: larger;
+        }
+        main{
+            width: 80%;
+            max-width: 850px;
+            margin: 30px auto;
+        }
+        section{
+            background-color: aliceblue;
+            padding: 30px;
+            margin-bottom:20px ;
+            border-radius: 15px;
+        }
+         h2{
+            color: rgb(37, 54, 247);
+            margin-bottom: 15px;
+         }
+
+        .skill{ 
+            display: inline-block;
+     background-color: rgb(180, 218, 251);
+     color: rgb(40, 8, 254);
+     margin-right: 20px;
+     padding: 9px 13px;
+     border-radius: 5px;
+    }
+    label{
+        display: block;
+        margin-top:12px ;
+        margin-bottom: 5px;
+    }
+    input,textarea{
+        width: 100%;
+        padding-top: 10px;
+        padding-bottom: 7px;
+        border-radius: 2px solid;
+    }
+    textarea{
+        padding: 20px;
+        resize: top;
+    }
+    button{
+        background-color: #6d90e7;
+        color: rgb(247, 247, 248);
+        padding:12px 18px;
+       border-radius: 5px;
+       margin-top: 20px;
+       cursor: pointer;
+
+    }
+    button:hover{
+       background-color: #f3f4f7;
+    }
+    footer{
+    background-color: rgb(51, 45, 45);
+    padding: 20px;
+    color: azure;
+    }
+    footer p{
+        font-style: italic;
+    }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>DHRUV KHATI</h1>
+        <p>future me india se nikalana hai</p>
+    </header>
+
+    <main>
+     <section>
+        <h2>about me</h2>
+        <p>kese ho guys kuch to banana aa gya hai</p>
+     </section>
+
+
+     <section>
+        <h2>SKILLS</h2>
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">PYTHON</div>
+        <div class="skill">JAVA</div>
+     </section>
+
+     <section>
+        <h2>contect me </h2>
+        <form>
+        <label for="name">name</label>
+        <input type="text" placeholder="enter your name">
+
+        <label for="number">number</label>
+        <input type="text" placeholder="enter your number">
+
+        <label for="email">email</label>
+        <textarea id="email" placeholder="write your email buddy" ></textarea>
+
+        <button type="submit">send MSG</button>
+        </form>
+     </section>
+    </main>
+     
+
+
+
+
+<footer>
+    <p >@2026 i become a job guy in 2031</p>
+    </footer>
+
+
+   
+</body>
+</html>
