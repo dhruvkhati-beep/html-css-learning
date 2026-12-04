@@ -1,2 +1,3 @@
 # html-css-learning
-My HTML, CSS projects and notes as I learn web development/full stack (BCA student)
+this is my first html and css project
+
